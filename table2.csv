@@ -1,0 +1,36 @@
+Characteristics,Healthy Controls,SLE Patients,P-value
+Age (years),"39.50 (27.00, 48.00)","43.00 (28.00, 49.00)",0.540
+Female,28 (93.3%),57 (95.0%),1.000
+BMI (kg/m2),22.34 ± 2.41,23.73 ± 4.52,0.061
+Current smoker,4 (13.3%),6 (10.0%),0.726
+Recent infection (≤2 weeks),2 (6.7%),8 (13.3%),0.486
+Recent antibiotics (≤2 weeks),2 (6.7%),7 (11.7%),0.712
+WBC ( נ10ˆ9/L),6.59 ± 1.35,2.77 ± 1.01,<0.001
+ESR (mm/h),8.97 ± 3.28,29.65 ± 9.54,<0.001
+hs-CRP (mg/L),"0.86 (0.74, 0.96)","3.97 (2.35, 7.56)",<0.001
+C3 (g/L),"1.22 (1.10, 1.37)","0.40 (0.26, 0.57)",<0.001
+C4 (g/L),"0.24 (0.20, 0.30)","0.13 (0.08, 0.18)",<0.001
+Serum GRN (ELISA),"14.26 (12.79, 15.26)","43.58 (38.44, 54.42)",<0.001
+Disease duration (years),—,"10.60 (6.57, 21.50)",—
+SLEDAI,—,"7.30 (6.17, 8.55)",—
+Lupus nephritis,—,12 (20.0%),—
+Arthritis,—,26 (43.3%),—
+Skin/mucosal involvement,—,47 (78.3%),—
+Hematologic involvement,—,31 (51.7%),—
+Anti-dsDNA positive (≥1),—,56 (93.3%),—
+Anti-dsDNA: Negative,—,4 (6.7%),—
+Anti-dsDNA: Weak positive,—,6 (10.0%),—
+Anti-dsDNA: Positive,—,43 (71.7%),—
+Anti-dsDNA: Strong positive,—,7 (11.7%),—
+Glucocorticoids (current),0 (0.0%),59 (98.3%),<0.001
+prednisone,—,33 (55.0%),—
+methylprednisolone,—,26 (43.3%),—
+NA,—,1 (1.7%),—
+"GC dose (mg/day, as prescribed)",—,"16.00 (11.50, 21.25)",—
+Prednisone-equivalent dose (mg/day),—,"18.75 (14.38, 25.00)",—
+Hydroxychloroquine (current),0 (0.0%),52 (86.7%),<0.001
+"Mycophenolate mofetil (MMF, current)",0 (0.0%),21 (35.0%),<0.001
+"Azathioprine (AZA, current)",0 (0.0%),4 (6.7%),0.297
+"Cyclophosphamide (CYC, current)",0 (0.0%),0 (0.0%),1.000
+Biologics (current),0 (0.0%),3 (5.0%),0.548
+Recent IV pulse (≤4 weeks),0 (0.0%),0 (0.0%),1.000
