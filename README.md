@@ -12,6 +12,10 @@
 Lijun Pang, Yunfei Li, Junjie Chen, Shuangshuang Shang, Ming Li, Chuanbing Huang. "GRN and KLRB1 define a shared peripheral-blood transcriptomic signature linking SLE and IPF". *Journal of Translational Autoimmunity* 12 (2026), article 100357.
 DOI: [10.1016/j.jtauto.2026.100357](https://doi.org/10.1016/j.jtauto.2026.100357) · Europe PMC: [PMC12955197](https://europepmc.org/article/PMC/PMC12955197)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The values sit in "Multimedia component 2" (`mmc2.xlsx`), whose sheet `DataEntry` has one row per participant (rows 2-91: 30 healthy controls, then 60 SLE patients; 33 columns) and whose sheets `Table2_Summary` and `Codebook` describe it. The workbook's own README sheet says `Table2_Summary` is the "manuscript-ready Table 2 computed from DataEntry". The paper's Table 2 is captioned "Clinical characteristics of the hospital validation cohort" and prints BMI (kg/m²) as 22.34 ± 2.41 (healthy controls) and 23.73 ± 4.52 (SLE). The Results (3.8) say:
@@ -184,7 +188,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Funding). "This work was supported by the 10.13039/501100001809 National Natural Science Foundation of China (grant No. 82574970 ); the Anhui Provincial Clinical Medical Research and Translational Program (grant No. 202304295107020115); the Special Project of the Institute of Xin’an Medicine and Modernization of Traditional Chinese Medicine, Institute of Big Health, 10.13039/501100009004 Anhui University of Chinese Medicine (grant No. 2023CXMMTCM015); the 2024 Key Scientific Research Project of Higher Education Institutions in Anhui Province (grant No. 2024AH050957); and the 2024 Scientific Research Project of the Anhui Provincial Health Commission (grant No. 2024Aa30428)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
