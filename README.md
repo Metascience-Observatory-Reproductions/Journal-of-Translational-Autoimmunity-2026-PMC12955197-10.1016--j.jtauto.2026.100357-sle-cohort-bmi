@@ -18,7 +18,7 @@ Findings discussed in this README file are presented for informational purposes 
 
 ## Dataset
 
-The values sit in "Multimedia component 2" (`mmc2.xlsx`), whose sheet `DataEntry` has one row per participant (rows 2-91: 30 healthy controls, then 60 SLE patients; 33 columns) and whose sheets `Table2_Summary` and `Codebook` describe it. The workbook's own README sheet says `Table2_Summary` is the "manuscript-ready Table 2 computed from DataEntry". The paper's Table 2 is captioned "Clinical characteristics of the hospital validation cohort" and prints BMI (kg/m²) as 22.34 ± 2.41 (healthy controls) and 23.73 ± 4.52 (SLE). The Results (3.8) say:
+The values sit in "Multimedia component 2" (`mmc2.xlsx`), whose sheet `DataEntry` has one row per participant (rows 2-91: 30 healthy controls, then 60 SLE patients; 33 columns) and whose sheets `Table2_Summary` and `Codebook` describe it. The workbook's own README sheet describes `Table2_Summary` as Table 2 computed from `DataEntry`, ready for the manuscript. The paper's Table 2 is captioned "Clinical characteristics of the hospital validation cohort" and prints BMI (kg/m²) as 22.34 ± 2.41 (healthy controls) and 23.73 ± 4.52 (SLE). The Results (3.8) say:
 
 > "The cohort comprised 60 patients with SLE and 30 age-/sex-matched healthy controls (HCs), with comparable age, sex distribution, and BMI."
 
